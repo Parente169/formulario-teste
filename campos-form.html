@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crie seu Evento</title>
+    <link rel="stylesheet" href="style.css" />
+    
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <h1>Crie e compartilhe seu evento.</h1>
+        <p>O primeiro passo, ê prencher esse formulârio</p>
+      </header>
+      <form>
+        <fieldset>
+          <div class="fieldset-wrapper">
+            <legend>Informaçôes do evento</legend>
+            <div class="input-wrapper">
+              <label for="event-title"
+                >Titulo do Evento <span>(minimo 8 caracteres)</span></label
+              >
+              <input type="text" id="event-title" />
+            </div>
+
+            <div class="input-wrapper">
+              <label for="event-url"
+                >Link do Evento <span>(comece com https:)</span></label
+              >
+              <input type="url" id="event-url" />
+            </div>
+
+            <div class="input-wrapper">
+              <label for="event-whatsapp"
+                >Whatsapp para contato <span>(somente numeros)</span></label
+              >
+              <input type="number" id="event-whatsapp" />
+            </div>
+
+            <div class="input-wrapper">
+              <label for="event-info">Informações extras </label>
+              <textarea id="event-info"></textarea>
+            </div>
+            <div class="input-wrapper">
+              <label for="event-category">Categoria</label>
+              <select id="event-category">
+                <option value="live">Ao vivo</option>
+                <option value="podcast">Podcast</option>
+                <option value="mentorship">Mentoria</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <div class="fieldset-wrapper">
+            <legend>Privacidade</legend>
+
+            <div class="input-wrapper">
+              <label for="event-email"
+                >E-mail do administrador<span
+                  >(Digite um e-mail valido.)</span
+                ></label
+              >
+              <input type="text" id="event-email" />
+            </div>
+            <div class="input-wrapper">
+              <label for="event-password"
+                >Senha de Acesso <span>(minimo 8 caracteres)</span></label
+              >
+              <input type="password" id="event-password" />
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <div class="fieldset-wrapper">
+            <legend>Dia e hora</legend>
+
+            <div class="col-3">
+              <div class="input-wrapper">
+                <label for="event-date">Data</label>
+                <input type="date" id="event-datee" />
+              </div>
+              <div class="input-wrapper">
+                <label for="event-begin">Das</label>
+                <input type="time" id="event-begin" />
+              </div>
+              <div class="input-wrapper">
+                <label for="event-end">Atê</label>
+                <input type="time" id="event-end" />
+              </div>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+      <footer>
+        <button>
+          <div class="form-buttom">
+            <input class="button" type="submit" value="Salvar Evento" />
+          </div>
+        </button>
+      </footer>
+    </div>
+  </body>
+</html>
